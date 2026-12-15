@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "Please cite the version you used."
+type: dataset
+title: "AideReady US Home Care In-Service Training Requirements Dataset"
+authors:
+  - name: "AideReady"
+    website: "https://aideready.care/"
+version: "2026.12.15.2"
+date-released: "2026-12-15"
+license: CC-BY-4.0
+url: "https://github.com/baineh/aideready-home-care-training-requirements/releases/tag/v2026.12.15.2"
+abstract: "Compare training at hire and annual in-service requirements for home care programs across all 50 states and Washington, D.C. Each row names the program and links to the state guide and official sources."
+keywords:
+  - home care
+  - caregiver training
+  - in-service education
+  - United States

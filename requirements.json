@@ -1,0 +1,673 @@
+{
+  "name": "AideReady US Home Care In-Service Training Requirements Dataset",
+  "url": "https://aideready.care/requirements",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "description": "Compare training at hire and annual in-service requirements for home care programs across all 50 states and Washington, D.C. Each row names the program and links to the state guide and official sources.",
+  "publisher": "AideReady",
+  "publisherUrl": "https://aideready.care/",
+  "catalogUrl": "https://aideready.care/catalog",
+  "location": "Leawood, KS, US",
+  "contact": "support@aideready.care",
+  "attribution": "Credit AideReady, link to the dataset and CC BY 4.0 license, and describe any changes. The license covers AideReady’s original contributions to this dataset. Check the linked guide for the roles and programs each figure covers.",
+  "disclaimer": "Your agency remains the training provider of record. Not legal or regulatory advice.",
+  "counts": {
+    "states": 51,
+    "stateRules": 326,
+    "officialStateRules": 273,
+    "mirrorStateRules": 53
+  },
+  "states": [
+    {
+      "state": "AK",
+      "name": "Alaska",
+      "program": "Medicaid PCS / CFC agency (7 AAC 125)",
+      "atHire": "Orientation + CPR/first aid + med assist",
+      "perYear": "Topic/2-yr cycle (no annual hour count)",
+      "url": "https://aideready.care/requirements/alaska",
+      "officialSources": [
+        "https://health.alaska.gov/media/xtkfrzp5/pcs.pdf"
+      ]
+    },
+    {
+      "state": "AL",
+      "name": "Alabama",
+      "program": "No state non-medical license",
+      "atHire": "Per approved waiver / federal",
+      "perYear": "No state hour rule (12h federal HHA)",
+      "url": "https://aideready.care/requirements/alabama",
+      "officialSources": [
+        "https://www.alabamapublichealth.gov/providerstandards/rules.html",
+        "https://admincode.alaleg.gov/api/chapter/560-X-12",
+        "https://admincode.alaleg.gov/api/chapter/560-X-36"
+      ]
+    },
+    {
+      "state": "AR",
+      "name": "Arkansas",
+      "program": "State-licensed agency",
+      "atHire": "40 hours approved initial (class + clinical)",
+      "perYear": "12 hours",
+      "url": "https://aideready.care/requirements/arkansas",
+      "officialSources": [
+        "https://healthy.arkansas.gov/wp-content/uploads/Private_Care_Agencies_Rule_2024.pdf"
+      ]
+    },
+    {
+      "state": "AZ",
+      "name": "Arizona",
+      "program": "Medicaid in-home services",
+      "atHire": "See the guide",
+      "perYear": "6 hours",
+      "url": "https://aideready.care/requirements/arizona",
+      "officialSources": [
+        "https://www.azleg.gov/ars/36/00151.htm",
+        "https://azahcccs.gov/shared/Downloads/MedicalPolicyManual/1200/1240-A.pdf",
+        "https://www.azahcccs.gov/shared/Downloads/ACOM/PolicyFiles/400/429.pdf ; https://azahcccs.gov/shared/Downloads/MedicalPolicyManual/1200/1240-A.pdf ; supporting HTML (read in the browser today): https://azahcccs.gov/PlansProviders/CurrentProviders/DCW/TandT.html"
+      ]
+    },
+    {
+      "state": "CA",
+      "name": "California",
+      "program": "State-licensed agency",
+      "atHire": "5 hours of entry-level training before client contact",
+      "perYear": "5 hours",
+      "url": "https://aideready.care/requirements/california",
+      "officialSources": [
+        "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=HSC&sectionNum=1796.44.",
+        "https://www.dhcs.ca.gov/services/ltc/Documents/AppendixC-Waiver-CA0139R06.pdf",
+        "https://www.cdph.ca.gov/Programs/CHCQ/LCP/Pages/AFL-25-36.aspx"
+      ]
+    },
+    {
+      "state": "CO",
+      "name": "Colorado",
+      "program": "Licensed HCA (Class A / B)",
+      "atHire": "Interactive topics + visual skills check",
+      "perYear": "4–12 topics / 12 mo (managers: 12 h)",
+      "url": "https://aideready.care/requirements/colorado",
+      "officialSources": [
+        "https://www.coloradosos.gov/CCR/GenerateRulePdf.do?ruleVersionId=11492&fileName=6+CCR+1011-1+Chapter+26"
+      ]
+    },
+    {
+      "state": "CT",
+      "name": "Connecticut",
+      "program": "Homemaker-companion agencies from January 1, 2027",
+      "atHire": "8 paid hours within 90 days of hire",
+      "perYear": "8 paid hours of approved continuing education",
+      "url": "https://aideready.care/requirements/connecticut",
+      "officialSources": [
+        "https://prdext3.cga.ct.gov/2026/act/pa/pdf/2026PA-00050-R00HB-05143-PA.pdf",
+        "https://portal.ct.gov/dcp/knowledge-base/articles/homemaker-companion-agencies/approved-annual-training-courses"
+      ]
+    },
+    {
+      "state": "DC",
+      "name": "District of Columbia",
+      "program": "State-licensed agency",
+      "atHire": "75 hours approved initial classroom & practical",
+      "perYear": "12 hours",
+      "url": "https://aideready.care/requirements/district-of-columbia",
+      "officialSources": [
+        "https://dcregs.dc.gov/Common/DCMR/RuleList.aspx?DownloadFile=B0EB545F-0000-C36B-BB38-0B78CA7C040D",
+        "https://dcregs.dc.gov/Common/DCMR/RuleList.aspx?DownloadFile=A0EB545F-0000-CD1F-A2C1-E1CA59CB4D0D"
+      ]
+    },
+    {
+      "state": "DE",
+      "name": "Delaware",
+      "program": "PASA (§ 3345) / Aide-Only HHA (§ 3351)",
+      "atHire": "24-topic orientation / 75h HHA",
+      "perYear": "Annual test (PASA) / 12h (HHA)",
+      "url": "https://aideready.care/requirements/delaware",
+      "officialSources": [
+        "https://dhss.delaware.gov/dhcq/dhcq/opening-a-home-health-agency/"
+      ]
+    },
+    {
+      "state": "FL",
+      "name": "Florida",
+      "program": "Licensed home health agency",
+      "atHire": "40 hours (or competency exam); dementia training",
+      "perYear": "Annual in-service by topic + CPR",
+      "url": "https://aideready.care/requirements/florida",
+      "officialSources": [
+        "https://flrules.org/gateway/ruleNo.asp?id=59A-8.0095",
+        "https://www.flsenate.gov/laws/statutes/2026/430.5025",
+        "https://www.flsenate.gov/laws/statutes/2026/400.509",
+        "https://flrules.org/gateway/ruleNo.asp?id=59A-18.0081",
+        "https://ahca.myflorida.com/file/medicaid/Health_Exhibit%20II-B%20-%20Long-Term%20Care%20(LTC)%20Program_July%202026.pdf",
+        "https://apd.myflorida.com/providers/training/docs/apdprotocolissuancecredits.pdf",
+        "https://flrules.org/gateway/ruleNo.asp?id=59A-8.0099"
+      ]
+    },
+    {
+      "state": "GA",
+      "name": "Georgia",
+      "program": "State-licensed agency",
+      "atHire": "40 hours of initial training for most new personal care aides",
+      "perYear": "8 hours",
+      "url": "https://aideready.care/requirements/georgia",
+      "officialSources": [
+        "https://rules.sos.ga.gov/gac/111-8-65",
+        "https://careconnect.georgia.gov/article/policies-and-procedures-for-edwp-ccsp-and-source-personal-support-services",
+        "https://careconnect.georgia.gov/article/policies-and-procedures-for-edwp-ccsp-and-source-general-services",
+        "https://pamms.dhs.ga.gov/das/hcbs-5300-manual/208/"
+      ]
+    },
+    {
+      "state": "HI",
+      "name": "Hawaii",
+      "program": "Licensed home care agency (HAR 11-700)",
+      "atHire": "Orientation + nurse aide/equivalent (PCA)",
+      "perYear": "Continuous in-service (no hour count)",
+      "url": "https://aideready.care/requirements/hawaii",
+      "officialSources": [
+        "https://health.hawaii.gov/opppd/files/2018/08/11-700-8-1-18.pdf"
+      ]
+    },
+    {
+      "state": "IA",
+      "name": "Iowa",
+      "program": "Elderly Waiver, unskilled Consumer Directed Attendant Care",
+      "atHire": "13 hours and skills test for the orientation option",
+      "perYear": "12 hours (prorated)",
+      "url": "https://aideready.care/requirements/iowa",
+      "officialSources": [
+        "https://hhs.iowa.gov/media/18032/download#page=125",
+        "https://www.legis.iowa.gov/docs/code/2026/235B.16.pdf"
+      ]
+    },
+    {
+      "state": "ID",
+      "name": "Idaho",
+      "program": "No state HHA license (eff. 7/1/2025)",
+      "atHire": "Quality training / DD course if req.",
+      "perYear": "No state hour rule (12h federal HHA)",
+      "url": "https://aideready.care/requirements/idaho",
+      "officialSources": [
+        "https://healthandwelfare.idaho.gov/providers/acute-and-continuing-care/home-health-agencies"
+      ]
+    },
+    {
+      "state": "IL",
+      "name": "Illinois",
+      "program": "State-licensed agency",
+      "atHire": "10 hours of training at hire",
+      "perYear": "10 hours",
+      "url": "https://aideready.care/requirements/illinois",
+      "officialSources": [
+        "https://www.ilga.gov/legislation/ilcs/ilcs3.asp?ActID=1227",
+        "https://my.ilga.gov/ftp/JCAR/AdminCode/077/077002450B00710R.html",
+        "https://www.ilga.gov/commission/jcar/admincode/077/077002450B00400R.html",
+        "https://ilga.gov/ftp/JCAR/AdminCode/077/077009730001400R.html",
+        "https://my.ilga.gov/ftp/JCAR/AdminCode/089/089002400O15350R.html",
+        "https://ilga.gov/ftp/JCAR/AdminCode/089/089006860C02000R.html",
+        "https://my.ilga.gov/ftp/JCAR/AdminCode/089/089006860A00100R.html"
+      ]
+    },
+    {
+      "state": "IN",
+      "name": "Indiana",
+      "program": "State-licensed agency",
+      "atHire": "See the guide",
+      "perYear": "12 hours",
+      "url": "https://aideready.care/requirements/indiana",
+      "officialSources": [
+        "https://iar.iga.in.gov/code/2026/410/17#410-17-14-1"
+      ]
+    },
+    {
+      "state": "KS",
+      "name": "Kansas",
+      "program": "State-licensed agency",
+      "atHire": "Set by topic",
+      "perYear": "Set by topic, no hour count",
+      "url": "https://aideready.care/requirements/kansas",
+      "officialSources": [
+        "https://kssos.org/publications/register/volume-41/Issues/Issue-18/05-05-22-50103.html"
+      ]
+    },
+    {
+      "state": "KY",
+      "name": "Kentucky",
+      "program": "Licensed home health agency",
+      "atHire": "7 core topics (+ 6 h dementia)",
+      "perYear": "3 h dementia (cabinet-approved)",
+      "url": "https://aideready.care/requirements/kentucky",
+      "officialSources": [
+        "https://apps.legislature.ky.gov/law/kar/titles/902/020/081/"
+      ]
+    },
+    {
+      "state": "LA",
+      "name": "Louisiana",
+      "program": "State-licensed agency",
+      "atHire": "16 hours before providing direct care",
+      "perYear": "8 hours",
+      "url": "https://aideready.care/requirements/louisiana",
+      "officialSources": [
+        "https://www.doa.la.gov/media/dlzhuvmn/48v01.docx",
+        "https://www.doa.la.gov/media/nddmoi1p/48v2.docx"
+      ]
+    },
+    {
+      "state": "MA",
+      "name": "Massachusetts",
+      "program": "ASAP Home Care Program (651 CMR 3.00)",
+      "atHire": "Per Elder Affairs contract standards",
+      "perYear": "Per ASAP / EOEA standards (check contract)",
+      "url": "https://aideready.care/requirements/massachusetts",
+      "officialSources": [
+        "https://www.mass.gov/doc/651-cmr-3-home-care-program/download"
+      ]
+    },
+    {
+      "state": "MD",
+      "name": "Maryland",
+      "program": "Residential service agency (RSA)",
+      "atHire": "7 required topics + CPR & supervised practice",
+      "perYear": "No fixed hours in .11 (check waiver rules)",
+      "url": "https://aideready.care/requirements/maryland",
+      "officialSources": [
+        "https://dsd.maryland.gov/regulations/Pages/10.07.05.11.aspx"
+      ]
+    },
+    {
+      "state": "ME",
+      "name": "Maine",
+      "program": "PCA (Ch. 129) / HHA (Ch. 119)",
+      "atHire": "CNA or PSS (within 9 mo)",
+      "perYear": "No § 4 hour count / 12h (HHA)",
+      "url": "https://aideready.care/requirements/maine",
+      "officialSources": [
+        "https://www.maine.gov/dhhs/about/rulemaking/10-144-cmr-ch-129-personal-care-agency-licensing-rule-2024-05-22"
+      ]
+    },
+    {
+      "state": "MI",
+      "name": "Michigan",
+      "program": "No state license",
+      "atHire": "No state hour rule",
+      "perYear": "In-service twice a year (MI Choice)",
+      "url": "https://aideready.care/requirements/michigan",
+      "officialSources": [
+        "https://www.michigan.gov/en/lara/bureau-list/BSC/ACCS-Division/hha",
+        "https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-400-803 (definitions: https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-400-802)",
+        "https://mdhhs-pres-prod.michigan.gov/olmweb/EX/AS/Public/ASM/135.pdf",
+        "https://www.michigan.gov/mdhhs/doing-business/providers/providers/other/homehelp/agency-providers/agency-providers",
+        "https://www.michigan.gov/documents/mdhhs/MI_Choice_Waiver_Provider_Monitoring_Tool_726648_7.pdf (the current MI Choice page links a newer copy under michigan.gov/mdhhs/-/media/.../MI_Choice_Waiver_Provider_Monitoring_Tool.pdf)"
+      ]
+    },
+    {
+      "state": "MN",
+      "name": "Minnesota",
+      "program": "State-licensed agency",
+      "atHire": "See the guide",
+      "perYear": "8 hours",
+      "url": "https://aideready.care/requirements/minnesota",
+      "officialSources": [
+        "https://www.revisor.mn.gov/statutes/cite/144A.4796"
+      ]
+    },
+    {
+      "state": "MO",
+      "name": "Missouri",
+      "program": "Medicaid in-home services",
+      "atHire": "12 hours of orientation in the first 30 days",
+      "perYear": "5 hours",
+      "url": "https://aideready.care/requirements/missouri",
+      "officialSources": [
+        "https://www.sos.mo.gov/cmsimages/adrules/csr/current/19csr/19c15-7.pdf",
+        "https://mydss.mo.gov/sites/mydss/files/media/file/2026/06/Personal%20Care%20provider%20manual%20Published%206-12-2026.docx ; https://mydss.mo.gov/sites/mydss/files/media/file/2026/04/Aged-Disabled-Waiver-Provider-Manual.docx",
+        "https://www.sos.mo.gov/cmsimages/adrules/csr/current/13csr/13c70-91.pdf",
+        "https://www.sos.mo.gov/cmsimages/adrules/csr/current/19csr/19c15-8.pdf",
+        "https://www.sos.mo.gov/cmsimages/adrules/csr/current/19csr/19c30-26.pdf"
+      ]
+    },
+    {
+      "state": "MS",
+      "name": "Mississippi",
+      "program": "State-licensed agency",
+      "atHire": "See the guide",
+      "perYear": "12 hours",
+      "url": "https://aideready.care/requirements/mississippi",
+      "officialSources": [
+        "https://www.sos.ms.gov/adminsearch/ACCode/00000209c.pdf"
+      ]
+    },
+    {
+      "state": "MT",
+      "name": "Montana",
+      "program": "Medicaid in-home services",
+      "atHire": "16 hours interactive basic training before care",
+      "perYear": "8 hours",
+      "url": "https://aideready.care/requirements/montana",
+      "officialSources": [
+        "https://dphhs.mt.gov/assets/sltc/CommunityFirst/CFCAgencyBased/Section700/AB706.pdf",
+        "https://dphhs.mt.gov/assets/sltc/CommunityFirst/CFCAgencyBased/Section700/AB701.pdf"
+      ]
+    },
+    {
+      "state": "NC",
+      "name": "North Carolina",
+      "program": "State-licensed agency",
+      "atHire": "Set by topic",
+      "perYear": "Set by topic, no hour count",
+      "url": "https://aideready.care/requirements/north-carolina",
+      "officialSources": [
+        "https://info.ncdhhs.gov/DHSR/rules/2018/0726_13J_1110.pdf",
+        "https://info.ncdhhs.gov/DHSR/rules/2018/0726_13J_1107.pdf",
+        "https://info.ncdhhs.gov/DHSR/hcpr/flonaide.htm",
+        "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_131E/GS_131E-138.html (statute read on the SL 2023-150 page: https://ncleg.gov/EnactedLegislation/SessionLaws/HTML/2023-2024/SL2023-150.html); https://info.ncdhhs.gov/dhsr/ahc/training.html",
+        "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_131E/GS_131E-136.html; https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_131E/GS_131E-138.html; https://ncleg.gov/EnactedLegislation/SessionLaws/HTML/2023-2024/SL2023-150.html",
+        "https://medicaid.ncdhhs.gov/media/12377/download"
+      ]
+    },
+    {
+      "state": "ND",
+      "name": "North Dakota",
+      "program": "State-licensed agency",
+      "atHire": "75 hours initial training & competency program",
+      "perYear": "12 hours",
+      "url": "https://aideready.care/requirements/north-dakota",
+      "officialSources": [
+        "https://ndlegis.gov/information/acdata/pdf/33-03-10.1.pdf"
+      ]
+    },
+    {
+      "state": "NE",
+      "name": "Nebraska",
+      "program": "State-licensed agency",
+      "atHire": "See the guide",
+      "perYear": "4 hours",
+      "url": "https://aideready.care/requirements/nebraska",
+      "officialSources": [
+        "https://nebraskalegislature.gov/laws/statutes.php?statute=71-6606",
+        "https://rules.nebraska.gov/rules?agencyId=37&titleId=104"
+      ]
+    },
+    {
+      "state": "NH",
+      "name": "New Hampshire",
+      "program": "Licensed HCSPA (He-P 822)",
+      "atHire": "8 hours (PCSP ADLs) + orientation",
+      "perYear": "4 mandatory topics (no hour count)",
+      "url": "https://aideready.care/requirements/new-hampshire",
+      "officialSources": [
+        "https://www.dhhs.nh.gov/sites/g/files/ehbemt476/files/inline-documents/sonh/he-p822.pdf"
+      ]
+    },
+    {
+      "state": "NJ",
+      "name": "New Jersey",
+      "program": "Medicaid personal care",
+      "atHire": "76 hours (CHHA certification)",
+      "perYear": "12 hours (Medicaid PCA)",
+      "url": "https://aideready.care/requirements/new-jersey",
+      "officialSources": [
+        "https://pub.njleg.gov/Bills/2026/PL26/45_.HTM",
+        "https://www.nj.gov/humanservices/ddd/assets/documents/providers/overview-new-dsp-training-requirements.pdf"
+      ]
+    },
+    {
+      "state": "NM",
+      "name": "New Mexico",
+      "program": "Licensed HHA (8.370.22 NMAC)",
+      "atHire": "75 hours (approved curriculum)",
+      "perYear": "12 hours",
+      "url": "https://aideready.care/requirements/new-mexico",
+      "officialSources": [
+        "https://www.srca.nm.gov/nmac/nmregister/pdf/xxxv12_HSD%20rules%20ADOPTED%20RULES_HSD%20filings_pp%20923-1096.pdf#page=141"
+      ]
+    },
+    {
+      "state": "NV",
+      "name": "Nevada",
+      "program": "State-licensed agency",
+      "atHire": "See the guide",
+      "perYear": "8 hours",
+      "url": "https://aideready.care/requirements/nevada",
+      "officialSources": [
+        "https://www.leg.state.nv.us/nac/NAC-449.html#NAC449Sec3975",
+        "https://www.leg.state.nv.us/nac/NAC-449.html#NAC449Sec3977",
+        "https://www.leg.state.nv.us/nac/NAC-449.html#NAC449Sec39735",
+        "https://www.leg.state.nv.us/nac/NAC-449.html#NAC449Sec3976"
+      ]
+    },
+    {
+      "state": "NY",
+      "name": "New York",
+      "program": "State-licensed agency",
+      "atHire": "See the guide",
+      "perYear": "12 hours",
+      "url": "https://aideready.care/requirements/new-york",
+      "officialSources": [
+        "https://regs.health.ny.gov/node/45143",
+        "https://regs.health.ny.gov/node/45219",
+        "https://www.health.ny.gov/facilities/home_care/dal/docs/17-01.pdf",
+        "https://regs.health.ny.gov/node/53914",
+        "https://www.health.ny.gov/professionals/home_care/hhtap_training_program_faq.htm",
+        "https://www.health.ny.gov/professionals/nursing_home_administrator/dal/docs/dal_drs_25-02.pdf",
+        "https://www.health.ny.gov/professionals/diseases/reporting/communicable/infection/hcp_training.htm",
+        "https://regs.health.ny.gov/node/54365",
+        "https://www.health.ny.gov/facilities/home_care/dal/docs/21-09.pdf"
+      ]
+    },
+    {
+      "state": "OH",
+      "name": "Ohio",
+      "program": "Medicaid waiver providers",
+      "atHire": "See the guide",
+      "perYear": "6 hours (PASSPORT) / 8 hours (OHCW)",
+      "url": "https://aideready.care/requirements/ohio",
+      "officialSources": [
+        "https://codes.ohio.gov/ohio-administrative-code/rule-173-39-02.11",
+        "https://codes.ohio.gov/ohio-revised-code/section-173.525",
+        "https://codes.ohio.gov/ohio-administrative-code/rule-173-39-02.8",
+        "https://codes.ohio.gov/ohio-administrative-code/rule-5160-46-04",
+        "https://codes.ohio.gov/ohio-administrative-code/rule-3701-60-02",
+        "https://codes.ohio.gov/ohio-administrative-code/rule-5123-2-08 (appendix: https://codes.ohio.gov/assets/laws/administrative-code/pdfs/5123/0/2/5123-2-08_PH_FF_A_APP3_20240919_1204.pdf)"
+      ]
+    },
+    {
+      "state": "OK",
+      "name": "Oklahoma",
+      "program": "Licensed home care agency",
+      "atHire": "Orientation + SHA competency exam",
+      "perYear": "In-service by policy (no hour count)",
+      "url": "https://aideready.care/requirements/oklahoma",
+      "officialSources": [
+        "https://oklahoma.gov/content/dam/ok/en/health/health2/aem-documents/protective-health/hrds/home-care-administrator/662.pdf"
+      ]
+    },
+    {
+      "state": "OR",
+      "name": "Oregon",
+      "program": "State-licensed agency",
+      "atHire": "4 hours agency orientation (+ 8 h initial)",
+      "perYear": "6 hours",
+      "url": "https://aideready.care/requirements/oregon",
+      "officialSources": [
+        "https://secure.sos.state.or.us/oard/viewSingleRule.action?ruleVrsnRsn=306483"
+      ]
+    },
+    {
+      "state": "PA",
+      "name": "Pennsylvania",
+      "program": "State-licensed agency",
+      "atHire": "Set by topic",
+      "perYear": "Set by topic, no hour count",
+      "url": "https://aideready.care/requirements/pennsylvania",
+      "officialSources": [
+        "https://www.pacodeandbulletin.gov/Display/pacode?file=/secure/pacode/data/028/chapter611/chap611toc.html&d=reduce",
+        "https://www.pacodeandbulletin.gov/Display/pacode?file=/secure/pacode/data/028/chapter611/s611.55.html",
+        "https://www.pacodeandbulletin.gov/Display/pacode?file=/secure/pacode/data/028/chapter601/chap601toc.html&d=reduce",
+        "https://www.pacodeandbulletin.gov/Display/pacode?file=/secure/pacode/data/028/chapter601/s601.35.html&d=reduce",
+        "https://www.pacodeandbulletin.gov/Display/pacode?file=/secure/pacode/data/055/chapter52/s52.21.html&d=reduce",
+        "https://www.pa.gov/content/dam/copapwp-pagov/en/dhs/documents/contact/dhs-offices/documents/oltl/oltl-waivers/2026-chc-waiver/2026-01-28-chc-1915c-service-definitions.pdf (listed on https://www.pa.gov/agencies/dhs/resources/medicaid/waivers/chc-waiver-amendment)",
+        "https://www.pacodeandbulletin.gov/Display/pacode?file=/secure/pacode/data/055/chapter6100/s6100.143.html&d=reduce"
+      ]
+    },
+    {
+      "state": "RI",
+      "name": "Rhode Island",
+      "program": "Licensed home care provider",
+      "atHire": "25 h homemaker (20 class + 5 practical)",
+      "perYear": "Ongoing in-service by topic",
+      "url": "https://aideready.care/requirements/rhode-island",
+      "officialSources": [
+        "https://rules.sos.ri.gov/regulations/part/216-40-10-17"
+      ]
+    },
+    {
+      "state": "SC",
+      "name": "South Carolina",
+      "program": "Medicaid in-home services",
+      "atHire": "See the guide",
+      "perYear": "10 hours",
+      "url": "https://aideready.care/requirements/south-carolina",
+      "officialSources": [
+        "https://www.scdhhs.gov/sites/dhhs/files/documents/-Personal%20Care%20Scope%20%20Final%20Draft%207-1-25.pdf",
+        "https://dph.sc.gov/sites/scdph/files/Library/Regulations/R.60-122.pdf",
+        "https://www.scstatehouse.gov/code/t44c070.php",
+        "https://www.scdhhs.gov/sites/dhhs/files/documents/-Attendant%20Care%20Self-Directed%20Final%20Draft%207-1-25.pdf"
+      ]
+    },
+    {
+      "state": "SD",
+      "name": "South Dakota",
+      "program": "No state license",
+      "atHire": "No state hour rule",
+      "perYear": "No state hour rule (12h federal HHA)",
+      "url": "https://aideready.care/requirements/south-dakota",
+      "officialSources": [
+        "https://doh.sd.gov/healthcare-professionals/health-facility-licensure/facility-types/home-health-agencies-hha/"
+      ]
+    },
+    {
+      "state": "TN",
+      "name": "Tennessee",
+      "program": "Licensed PSSA (Ch. 0940-05-38)",
+      "atHire": "7-area basic competency (no hour count)",
+      "perYear": "Annual job-related training (no hour count)",
+      "url": "https://aideready.care/requirements/tennessee",
+      "officialSources": [
+        "https://publications.tnsosfiles.com/rules/0940/0940-05/0940-05-38.20221201.pdf"
+      ]
+    },
+    {
+      "state": "TX",
+      "name": "Texas",
+      "program": "State-licensed agency",
+      "atHire": "Set by topic",
+      "perYear": "Set by topic, no hour count",
+      "url": "https://aideready.care/requirements/texas",
+      "officialSources": [
+        "https://capitol.texas.gov/tlodocs/89R/billtext/html/SB00463F.htm (enrolled bill, fetched live) and http://web.archive.org/web/20250219004342/https://statutes.capitol.texas.gov/Docs/HS/htm/HS.331.htm (official statute text, archived snapshot)"
+      ]
+    },
+    {
+      "state": "UT",
+      "name": "Utah",
+      "program": "State-licensed agency",
+      "atHire": "See the guide",
+      "perYear": "6 hours",
+      "url": "https://aideready.care/requirements/utah",
+      "officialSources": [
+        "https://adminrules.utah.gov/Rule/1085/51/3420/R432"
+      ]
+    },
+    {
+      "state": "VA",
+      "name": "Virginia",
+      "program": "State-licensed agency",
+      "atHire": "See the guide",
+      "perYear": "12 hours",
+      "url": "https://aideready.care/requirements/virginia",
+      "officialSources": [
+        "https://law.lis.virginia.gov/admincode/title12/agency5/chapter381/section360/",
+        "https://law.lis.virginia.gov/admincode/title12/agency5/chapter381/section290/",
+        "https://law.lis.virginia.gov/admincode/title12/agency5/chapter381/section200/",
+        "https://law.lis.virginia.gov/admincode/title12/agency5/chapter381/section330/",
+        "https://law.lis.virginia.gov/admincode/title12/agency5/chapter381/section170/",
+        "https://law.lis.virginia.gov/admincode/title12/agency5/chapter381/section30/",
+        "https://law.lis.virginia.gov/admincode/title12/agency30/chapter120/section930/",
+        "https://law.lis.virginia.gov/admincode/title12/agency30/chapter120/section930/ and https://law.lis.virginia.gov/vacode/32.1-331.04",
+        "https://law.lis.virginia.gov/admincode/title12/agency30/chapter122/section180/"
+      ]
+    },
+    {
+      "state": "VT",
+      "name": "Vermont",
+      "program": "Designated HHA (eff. July 1, 2026)",
+      "atHire": "Patient-specific competency / CoP",
+      "perYear": "No state hour rule (12h federal HHA)",
+      "url": "https://aideready.care/requirements/vermont",
+      "officialSources": [
+        "https://dail.vermont.gov/sites/dail/files/documents/Home-Health-Regulations.pdf"
+      ]
+    },
+    {
+      "state": "WA",
+      "name": "Washington",
+      "program": "Licensed home care agency",
+      "atHire": "75 hours (orientation, safety, and basic)",
+      "perYear": "12 hours (DSHS-approved only)",
+      "url": "https://aideready.care/requirements/washington",
+      "officialSources": [
+        "https://app.leg.wa.gov/RCW/default.aspx?cite=70.127.020",
+        "https://app.leg.wa.gov/WAC/default.aspx?cite=388-71-0523",
+        "https://app.leg.wa.gov/WAC/default.aspx?cite=388-71-0860",
+        "https://app.leg.wa.gov/WAC/default.aspx?cite=388-71-0875",
+        "https://app.leg.wa.gov/WAC/default.aspx?cite=388-71-0991",
+        "https://app.leg.wa.gov/WAC/default.aspx?cite=246-980-110",
+        "https://app.leg.wa.gov/RCW/default.aspx?cite=74.39A.341",
+        "https://app.leg.wa.gov/WAC/default.aspx?cite=388-71-0985",
+        "https://app.leg.wa.gov/WAC/default.aspx?cite=388-71-1026",
+        "https://www.dshs.wa.gov/adult-and-aging-services/information-long-term-care-professionals-and-providers/long-term-care-training-and-classes/continuing-education-long-term-care-workers",
+        "https://app.leg.wa.gov/WAC/default.aspx?cite=246-335-425",
+        "https://app.leg.wa.gov/WAC/default.aspx?cite=246-335-445",
+        "https://app.leg.wa.gov/WAC/default.aspx?cite=246-335-525",
+        "https://app.leg.wa.gov/WAC/default.aspx?cite=246-335-545"
+      ]
+    },
+    {
+      "state": "WI",
+      "name": "Wisconsin",
+      "program": "Personal care agency (DHS 105.17)",
+      "atHire": "7 orientation topics + skill demos",
+      "perYear": "Ongoing instruction (no hour count)",
+      "url": "https://aideready.care/requirements/wisconsin",
+      "officialSources": [
+        "https://docs.legis.wisconsin.gov/code/admin_code/dhs/101/105/17/1n",
+        "https://docs.legis.wisconsin.gov/code/admin_code/dhs/101/105/17/3"
+      ]
+    },
+    {
+      "state": "WV",
+      "name": "West Virginia",
+      "program": "Medicaid ADW / PC (approval-gated)",
+      "atHire": "11-area competency curriculum",
+      "perYear": "2h ADW / 4h PC (OA-reviewed)",
+      "url": "https://aideready.care/requirements/west-virginia",
+      "officialSources": [
+        "https://bms.wv.gov/media/41402/download?inline",
+        "https://bms.wv.gov/media/40115/download?inline",
+        "https://bms.wv.gov/media/39999/download?inline"
+      ]
+    },
+    {
+      "state": "WY",
+      "name": "Wyoming",
+      "program": "Licensed Home Health Agency (Ch. 9)",
+      "atHire": "8h homemaker / CNA+16h HHA",
+      "perYear": "No state annual hour count",
+      "url": "https://aideready.care/requirements/wyoming",
+      "officialSources": [
+        "https://health.wyo.gov/wp-content/uploads/2016/11/HLS-Rule-Ch-9-Home-Health.pdf",
+        "https://health.wyo.gov/wp-content/uploads/2024/01/Medicaid-Chapter-34-Clean.docx.pdf"
+      ]
+    }
+  ]
+}

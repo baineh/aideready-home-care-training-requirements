@@ -1,0 +1,19 @@
+{
+  "title": "AideReady US Home Care In-Service Training Requirements Dataset",
+  "upload_type": "dataset",
+  "creators": [
+    {
+      "name": "AideReady"
+    }
+  ],
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "keywords": [
+    "home care",
+    "caregiver training",
+    "in-service education",
+    "United States"
+  ],
+  "version": "2026.12.15.2",
+  "description": "<p>Compare training at hire and annual in-service requirements for home care programs in all 50 states and Washington, D.C. This December 15, 2026 snapshot includes one row per jurisdiction and 142 distinct links to official sources.</p><p>Each row names the program it covers. Some states specify hours, while others require particular topics or skills. Follow the state guide and original sources to check which rules apply to a particular role or program.</p><p>The JSON file contains the comparison table and national citation counts. The ZIP includes the data, methodology, citation, license, and checksums. AideReady publishes the state guides at https://aideready.care/requirements.</p>"
+}
